@@ -1,0 +1,10 @@
+gradio==4.16.0
+langchain==0.1.0
+langchain-groq==0.0.1
+langchain-experimental==0.0.62
+langchain-core==0.1.10
+langchainhub==0.1.20
+pandas==2.0.3
+numpy==1.26.0
+huggingface-hub==0.20.0
+pydantic==2.5.0
